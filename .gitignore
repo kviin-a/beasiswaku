@@ -1,0 +1,6 @@
+/.env
+/native/uploads/*
+!/native/uploads/.gitkeep
+/storage/app/public/pengajuan/*
+/storage/framework/views/*
+/storage/logs/*.log
